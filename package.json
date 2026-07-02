@@ -1,0 +1,15 @@
+{
+  "name": "baseconv-cli",
+  "version": "0.1.0",
+  "description": "Convert integers between bases 2 and 36 with grouped output.",
+  "type": "module",
+  "bin": {
+    "baseconv": "./src/baseconv.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/baseconv.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "author": "Evan Bishop",
+  "license": "MIT"
+}
